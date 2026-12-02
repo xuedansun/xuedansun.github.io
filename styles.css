@@ -329,6 +329,7 @@ html[data-lang="en"] .hero__claim { line-height: 1.68; }
 .band__label h1,
 .band__label h1,
 .band__label h1,
+.band__label h1,
 .band__label h2 {
   margin: 0;
   font-size: 1.3rem;
@@ -343,6 +344,7 @@ html[data-lang="en"] .hero__claim { line-height: 1.68; }
   color: var(--ink-3);
 }
 html[data-lang="en"] .band__label h1,
+.band__label h1,
 .band__label h1,
 .band__label h1,
 .band__label h1,
