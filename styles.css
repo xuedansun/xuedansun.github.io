@@ -12,13 +12,6 @@
   font-display: swap;
 }
 @font-face {
-  font-family: "Newsreader";
-  src: url("assets/fonts/newsreader-400-italic.woff2") format("woff2");
-  font-weight: 200 800;
-  font-style: italic;
-  font-display: swap;
-}
-@font-face {
   font-family: "IBM Plex Sans";
   src: url("assets/fonts/plex-400.woff2") format("woff2");
   font-weight: 100 700;
@@ -27,18 +20,18 @@
 }
 
 :root {
-  /* palette sampled from the research-map figure: pale blue-lilac paper,
-     indigo text, periwinkle accent */
-  --ink: #1c1c3a;
-  --ink-2: #4b4b6e;
-  --ink-3: #7a7a98;
-  --rule: #dfe2f0;
-  --rule-2: #c7cce3;
-  --paper: #f4f6fb;
+  /* Palette: paper nearly white, ink near-black indigo, one periwinkle accent.
+     Every grey below clears WCAG AA (4.5:1) on both paper and surface. */
+  --ink: #101024;
+  --ink-2: #3a3a5a;
+  --ink-3: #63637f;
+  --rule: #dfe3f2;
+  --rule-2: #c6cbe4;
+  --paper: #f4f6fd;
   --surface: #ffffff;
-  --wash: #eaedf9;
-  --accent: #5a5ba8;
-  --accent-deep: #43448a;
+  --wash: #eff1fc;
+  --accent: #4a4ba8;
+  --accent-deep: #35367f;
 
   --sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "PingFang SC",
     "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
@@ -46,7 +39,8 @@
 
   --r: 10px;
   --r-sm: 6px;
-  --lift: 0 1px 2px rgba(40, 40, 90, 0.05), 0 16px 34px -24px rgba(40, 40, 90, 0.5);
+  --lift: 0 1px 2px rgba(20, 20, 60, 0.06), 0 18px 38px -26px rgba(20, 20, 60, 0.55);
+  --lift-hover: 0 2px 5px rgba(20, 20, 60, 0.07), 0 24px 44px -28px rgba(20, 20, 60, 0.6);
 
   --gut: clamp(20px, 5vw, 72px);
   --maxw: 1240px;
@@ -115,7 +109,7 @@ html[data-lang="en"] .zh { display: none !important; }
   align-items: center;
   gap: clamp(14px, 3vw, 40px);
   padding: 13px var(--gut);
-  background: rgba(244, 246, 251, 0.9);
+  background: rgba(244, 246, 253, 0.88);
   border-bottom: 1px solid var(--rule);
   backdrop-filter: saturate(150%) blur(10px);
 }
@@ -203,7 +197,7 @@ html[data-lang="en"] .zh { display: none !important; }
   font-size: clamp(2.55rem, 6.2vw, 4.7rem);
   font-weight: 600;
   line-height: 0.98;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.038em;
 }
 html[data-lang="en"] .hero__name {
   font-family: var(--serif);
@@ -331,6 +325,10 @@ html[data-lang="en"] .hero__claim { line-height: 1.68; }
 .band__label h1,
 .band__label h1,
 .band__label h1,
+.band__label h1,
+.band__label h1,
+.band__label h1,
+.band__label h1,
 .band__label h2 {
   margin: 0;
   font-size: 1.3rem;
@@ -345,6 +343,10 @@ html[data-lang="en"] .hero__claim { line-height: 1.68; }
   color: var(--ink-3);
 }
 html[data-lang="en"] .band__label h1,
+.band__label h1,
+.band__label h1,
+.band__label h1,
+.band__label h1,
 .band__label h1,
 .band__label h1,
 .band__label h1,
@@ -369,8 +371,6 @@ html[data-lang="en"] .band__label h1,
 .prose p:last-child { margin-bottom: 0; }
 html[data-lang="en"] .prose p { line-height: 1.78; }
 
-
-
 /* ---- publications: equal cards, one per paper ---- */
 .papers {
   display: grid;
@@ -394,7 +394,7 @@ html[data-lang="en"] .prose p { line-height: 1.78; }
 .paper:hover {
   border-color: var(--rule-2);
   transform: translateY(-2px);
-  box-shadow: 0 2px 4px rgba(40, 40, 90, 0.06), 0 22px 40px -26px rgba(40, 40, 90, 0.55);
+  box-shadow: var(--lift-hover);
 }
 
 .paper__plate {
@@ -414,26 +414,6 @@ html[data-lang="en"] .prose p { line-height: 1.78; }
 .paper:hover .paper__plate img { transform: scale(1.025); }
 
 /* papers whose PDF is not to hand get a typographic plate of the same size */
-.paper__plate--text { display: grid; place-items: center; }
-.paper__plate--text p {
-  margin: 0;
-  padding: 0 18px;
-  text-align: center;
-  font-family: var(--serif);
-  font-size: 1.12rem;
-  line-height: 1.35;
-  letter-spacing: -0.01em;
-  color: var(--ink);
-}
-.paper__plate--text span { display: block; }
-.paper__plate--text span + span {
-  margin-top: 5px;
-  font-family: var(--sans);
-  font-size: 0.82rem;
-  font-variant-numeric: tabular-nums;
-  letter-spacing: 0.02em;
-  color: var(--ink-3);
-}
 
 .paper__body {
   display: flex;
@@ -454,8 +434,7 @@ html[data-lang="en"] .prose p { line-height: 1.78; }
   color: var(--ink-3);
 }
 .paper__journal { color: var(--accent); font-weight: 500; }
-.paper__date,
-.paper__year { font-variant-numeric: tabular-nums; }
+.paper__date { font-variant-numeric: tabular-nums; }
 
 .paper__title {
   margin: 0;
@@ -505,23 +484,6 @@ html[data-lang="en"] .prose p { line-height: 1.78; }
   max-width: 40em;
   font-size: 1rem;
   line-height: 1.65;
-}
-
-.history {
-  margin-top: clamp(28px, 4vw, 44px);
-  padding-top: 24px;
-  border-top: 1px solid var(--rule);
-}
-.history__title {
-  margin: 0 0 10px;
-  font-size: 0.9rem;
-  font-weight: 600;
-}
-.history__line {
-  margin: 0;
-  font-size: 0.95rem;
-  line-height: 1.95;
-  color: var(--ink-2);
 }
 
 /* ---- contact ---- */
@@ -727,4 +689,33 @@ main > section.band:first-child { border-top: 0; }
 
 @media (max-width: 560px) {
   .cv__item { grid-template-columns: 1fr; gap: 4px; }
+}
+
+/* ---------------------------------------------------------------
+   Print: an academic page is often saved as a PDF
+   --------------------------------------------------------------- */
+@media print {
+  .topbar,
+  .lang,
+  .skip,
+  .foot__credit { display: none !important; }
+
+  body { background: #fff; color: #000; }
+
+  .hero { padding-top: 0; }
+
+  .paper,
+  .cv__item,
+  .route,
+  .projects__item { break-inside: avoid; }
+
+  .paper {
+    border: 1px solid #ccc;
+    box-shadow: none;
+  }
+
+  .papers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+  a { text-decoration: none; color: #000; }
+  a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 9pt; color: #555; }
 }
