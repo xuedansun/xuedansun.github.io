@@ -42,4 +42,16 @@
   if (year) {
     year.textContent = String(new Date().getFullYear());
   }
+  /* honour prefers-reduced-motion for the hero figure */
+  var media = document.querySelector(".hero__media");
+  if (media && media.pause) {
+    try {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        media.removeAttribute("autoplay");
+        media.pause();
+      }
+    } catch (err) {
+      /* no matchMedia: leave the browser default */
+    }
+  }
 })();

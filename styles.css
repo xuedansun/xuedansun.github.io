@@ -239,7 +239,7 @@ html[data-lang="en"] .hero__claim { line-height: 1.68; }
 
 .hero__plate { margin: 0; }
 .hero__plate img { width: 100%; max-width: 520px; margin-left: auto; }
-.hero__gif {
+.hero__media {
   display: block;
   width: 100%;
   max-width: 440px;
@@ -247,6 +247,7 @@ html[data-lang="en"] .hero__claim { line-height: 1.68; }
   margin-left: auto;
   border-radius: var(--r);
   box-shadow: var(--lift);
+  background: var(--surface);
 }
 
 /* the research-map poster: full column width, framed, with its own caption */
@@ -326,6 +327,7 @@ html[data-lang="en"] .hero__claim { line-height: 1.68; }
 .band__label h1,
 .band__label h1,
 .band__label h1,
+.band__label h1,
 .band__label h2 {
   margin: 0;
   font-size: 1.3rem;
@@ -340,6 +342,7 @@ html[data-lang="en"] .hero__claim { line-height: 1.68; }
   color: var(--ink-3);
 }
 html[data-lang="en"] .band__label h1,
+.band__label h1,
 .band__label h1,
 .band__label h1,
 .band__label h2 { font-family: var(--serif); font-weight: 500; font-size: 1.4rem; }
@@ -584,7 +587,7 @@ html[data-lang="en"] .prose p { line-height: 1.78; }
     gap: clamp(30px, 6vw, 44px);
   }
   .hero__plate img { max-width: 440px; margin: 0; }
-  .hero__gif { max-width: 420px; margin: 0 auto; }
+  .hero__media { max-width: 420px; margin: 0 auto; }
   .hero__plate figcaption { margin: 14px 0 0; }
 
   .band {
