@@ -232,6 +232,13 @@ html[data-lang="en"] .hero__claim { line-height: 1.68; }
 
 .hero__plate { margin: 0; }
 .hero__plate img { width: 100%; max-width: 520px; margin-left: auto; }
+.g4-canvas {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  aspect-ratio: 1 / 1;
+  margin-left: auto;
+}
 .hero__plate figcaption {
   max-width: 40ch;
   margin: 16px 0 0 auto;
@@ -360,54 +367,93 @@ html[data-lang="en"] .prose p { line-height: 1.78; }
   color: var(--ink-2);
 }
 
-/* ---- publications ---- */
+/* ---- publications: equal cards, one per paper ---- */
 .papers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 2.2vw, 26px);
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .paper {
-  display: grid;
-  grid-template-columns: 188px minmax(0, 1fr);
-  gap: clamp(18px, 3vw, 36px);
-  align-items: start;
-  padding: clamp(22px, 3vw, 30px) 0;
-  border-top: 1px solid var(--rule);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  box-shadow: 0 1px 2px rgba(16, 28, 36, 0.04), 0 10px 26px -22px rgba(16, 28, 36, 0.45);
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
 }
-.paper:first-child { padding-top: 0; border-top: 0; }
+.paper:hover {
+  border-color: var(--rule-2);
+  transform: translateY(-2px);
+  box-shadow: 0 16px 34px -24px rgba(16, 28, 36, 0.5);
+}
 
+.paper__plate {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--wash);
+  border-bottom: 1px solid var(--rule);
+}
 .paper__plate img {
   width: 100%;
-  border: 1px solid var(--rule);
-  background: #fff;
-  transition: border-color 0.25s ease;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.55s cubic-bezier(0.22, 0.68, 0.28, 1);
 }
-.paper:hover .paper__plate img { border-color: var(--rule-2); }
+.paper:hover .paper__plate img { transform: scale(1.025); }
+
+/* papers whose PDF is not to hand get a typographic plate of the same size */
+.paper__plate--text { display: grid; place-items: center; }
+.paper__plate--text p {
+  margin: 0;
+  padding: 0 18px;
+  text-align: center;
+  font-family: var(--serif);
+  font-size: 1.12rem;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.paper__plate--text span { display: block; }
+.paper__plate--text span + span {
+  margin-top: 5px;
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  color: var(--ink-3);
+}
+
+.paper__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+  padding: clamp(15px, 1.7vw, 22px);
+}
 
 .paper__meta {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 6px 14px;
-  margin: 0 0 9px;
+  gap: 5px 12px;
+  margin: 0;
   font-size: 12.5px;
+  line-height: 1.5;
   color: var(--ink-3);
 }
 .paper__journal { color: var(--accent); font-weight: 500; }
 .paper__year { font-variant-numeric: tabular-nums; }
-.paper__role {
-  padding: 1px 7px;
-  border: 1px solid var(--rule-2);
-  font-size: 11.5px;
-  line-height: 1.6;
-  color: var(--ink-2);
-}
 
 .paper__title {
-  margin: 0 0 10px;
-  max-width: 32em;
-  font-size: 1.09rem;
+  margin: 0;
+  font-size: 1.01rem;
   font-weight: 600;
   line-height: 1.45;
   letter-spacing: -0.011em;
@@ -416,7 +462,7 @@ html[data-lang="en"] .prose p { line-height: 1.78; }
   text-decoration: underline;
   text-decoration-color: var(--rule-2);
   text-decoration-thickness: 1px;
-  text-underline-offset: 4px;
+  text-underline-offset: 3px;
   transition: color 0.2s ease, text-decoration-color 0.2s ease;
 }
 .paper__title a:hover {
@@ -426,55 +472,10 @@ html[data-lang="en"] .prose p { line-height: 1.78; }
 
 .paper__note {
   margin: 0;
-  max-width: 46em;
-  font-size: 0.95rem;
-  line-height: 1.75;
+  font-size: 0.92rem;
+  line-height: 1.72;
   color: var(--ink-2);
 }
-
-.more {
-  margin-top: clamp(30px, 4vw, 50px);
-  padding-top: 26px;
-  border-top: 1px solid var(--rule);
-}
-.more__title {
-  margin: 0 0 16px;
-  font-size: 0.95rem;
-  font-weight: 600;
-}
-.more__list {
-  display: grid;
-  gap: 16px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.more__list li {
-  display: grid;
-  grid-template-columns: 188px minmax(0, 1fr);
-  gap: clamp(18px, 3vw, 36px);
-  align-items: start;
-}
-.more__meta {
-  display: flex;
-  flex-direction: column;
-  gap: 1px;
-  margin: 0;
-  font-size: 12.5px;
-  line-height: 1.6;
-  color: var(--ink-3);
-}
-.more__name {
-  margin: 0;
-  font-size: 0.975rem;
-  line-height: 1.65;
-}
-.more__name a {
-  text-decoration: none;
-  border-bottom: 1px solid var(--rule-2);
-  transition: color 0.2s ease, border-color 0.2s ease;
-}
-.more__name a:hover { color: var(--accent); border-bottom-color: var(--accent); }
 
 /* ---- projects ---- */
 .projects { margin: 0; padding: 0; list-style: none; }
@@ -586,6 +587,7 @@ html[data-lang="en"] .prose p { line-height: 1.78; }
     gap: clamp(30px, 6vw, 44px);
   }
   .hero__plate img { max-width: 440px; margin: 0; }
+  .g4-canvas { max-width: 440px; margin: 0 auto; }
   .hero__plate figcaption { margin: 14px 0 0; }
 
   .band {

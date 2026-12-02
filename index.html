@@ -70,13 +70,15 @@
     </div>
 
     <figure class="hero__plate">
-      <img src="assets/g4-quadruplex-plate.png" width="1160" height="1156"
-           srcset="assets/g4-quadruplex-plate-640.png 640w, assets/g4-quadruplex-plate.png 1160w"
-           sizes="(max-width: 900px) 90vw, 520px"
-           alt="人端粒 DNA G-四链体的结构图：四条 DNA 链围成柱状，中心为配位的钾离子。">
+      <canvas id="g4-canvas" class="g4-canvas" width="520" height="520" role="img"
+              aria-label="旋转中的人端粒 G-四链体结构（PDB 1KF1）：四段 G-tract 以不同颜色表示，层间有三个配位的钾离子。"></canvas>
+      <noscript>
+        <img src="assets/g4-quadruplex-plate.png" width="1160" height="1156"
+             alt="人端粒 DNA G-四链体的结构图：四条 DNA 链围成柱状，中心为配位的钾离子。">
+      </noscript>
       <figcaption>
-        <span class="zh">人端粒 G-四链体 · 晶体结构 PDB 1KF1，中心圆点为配位 K⁺</span>
-        <span class="en">Human telomeric G-quadruplex, PDB 1KF1. The mark at the centre is a coordinated K⁺ ion.</span>
+        <span class="zh">人端粒 G-四链体（PDB 1KF1）：四段 G-tract 分色，青色为层间配位的 K⁺。缓慢旋转以显示四联体的堆叠。</span>
+        <span class="en">Human telomeric G-quadruplex, PDB 1KF1: the four G-tracts in colour, K⁺ in cyan. The rotation shows how the tetrads stack.</span>
       </figcaption>
     </figure>
   </section>
@@ -93,8 +95,8 @@
         <p class="zh">G-四链体（G4）由富含鸟嘌呤的序列折叠而成：四个鸟嘌呤以 Hoogsteen 氢键围成一个平面四联体，多个四联体在 K⁺ 配位下堆叠成柱。这类结构集中在启动子、端粒与复制起始区，是转录和复制机器必须解开或绕行的结构路障。</p>
         <p class="en">A G-quadruplex (G4) folds out of guanine-rich sequence. Four guanines hydrogen-bond into a planar tetrad, and stacked tetrads, held by coordinated K⁺, form a column. These structures cluster at promoters, telomeres and replication origins, where they become obstacles that transcription and replication machinery has to resolve or bypass.</p>
 
-        <p class="zh">我把这一结构问题放进肿瘤语境：在代谢应激与复制压力下，肿瘤细胞怎么解链、容忍，甚至利用 G4；染色质层面的相分离与组蛋白修饰，又如何决定一次转录暂停能否被释放。方法上结合结构选择性探针、活细胞成像，以及肝癌与结直肠癌模型。</p>
-        <p class="en">My work places that structural problem inside tumour biology: how cancer cells resolve, tolerate or exploit G4 under metabolic and replication stress, and how phase separation and histone modification decide whether a paused polymerase is released. The approaches combine structure-selective probes, live-cell imaging and liver and colorectal cancer models.</p>
+        <p class="zh">我的兴趣集中在一件事：肿瘤细胞在代谢与复制压力下怎么处理这些结构，以及这种处理能否被干预。具体分成四条线索。</p>
+        <p class="en">My interest comes down to one question: how tumour cells handle these structures under metabolic and replication stress, and whether that handling can be interfered with. It works out along four lines.</p>
       </div>
 
       <figure class="diagram">
@@ -106,35 +108,33 @@
         </figcaption>
       </figure>
 
-      <dl class="thrusts">
+            <dl class="thrusts">
         <div class="thrusts__row">
-          <dt>
-            <span class="zh">G4 解链与 DNA 修复</span>
-            <span class="en">G4 resolution and DNA repair</span>
-          </dt>
+          <dt><span class="zh">G-四链体的解链与修复</span><span class="en">Resolving G4 at stressed forks</span></dt>
           <dd>
-            <span class="zh">TRIB3 依赖的 G4 解链维持谷氨酰胺剥夺下的 DNA 修复；G4 驱动 KDM2B 相分离，把转录抑制与肿瘤免疫重塑耦合在一起。</span>
-            <span class="en">TRIB3-dependent G4 resolution sustains DNA repair under glutamine deprivation. G4-driven KDM2B condensation couples transcriptional repression to immune remodelling in liver cancer.</span>
+            <span class="zh">TRIB3 依赖的 G4 解链维持谷氨酰胺剥夺下的 DNA 修复；G4 驱动的 KDM2B 相分离把转录抑制与免疫重塑连在一起。</span>
+            <span class="en">TRIB3-dependent G4 resolution sustains DNA repair under glutamine deprivation; G4-driven KDM2B condensation links transcriptional repression to immune remodelling.</span>
           </dd>
         </div>
         <div class="thrusts__row">
-          <dt>
-            <span class="zh">转录暂停的释放</span>
-            <span class="en">Releasing the paused polymerase</span>
-          </dt>
+          <dt><span class="zh">转录暂停的释放</span><span class="en">Pause release and chromatin state</span></dt>
           <dd>
-            <span class="zh">染色质可及性与转录暂停的释放如何塑造肿瘤异质性和耐药表型，是这一方向的核心问题。</span>
-            <span class="en">How chromatin accessibility and pause-release control shape tumour heterogeneity and drug tolerance.</span>
+            <span class="zh">染色质可及性与组蛋白修饰如何决定一次暂停的转录能否继续，以及这如何造成肿瘤异质性与耐药。</span>
+            <span class="en">How chromatin accessibility and histone modification decide whether a paused polymerase resumes, and how that produces heterogeneity and drug tolerance.</span>
           </dd>
         </div>
         <div class="thrusts__row">
-          <dt>
-            <span class="zh">把 G4 看见</span>
-            <span class="en">Making G4 visible</span>
-          </dt>
+          <dt><span class="zh">代谢应激与细胞命运</span><span class="en">Metabolic stress and cell fate</span></dt>
           <dd>
-            <span class="zh">发展 G4-Flame 一类可视化探针，在活细胞里读出 G4 出现的时间与位置，让结构假设可以被直接观察。</span>
-            <span class="en">Building visual probes such as G4-Flame so that when and where a G4 forms can be watched directly in living cells.</span>
+            <span class="zh">谷氨酰胺与糖代谢重编程如何把肿瘤细胞推入低增殖、耐药的滞育样状态。</span>
+            <span class="en">How glutamine and glucose reprogramming push tumour cells into slow-cycling, drug-tolerant diapause-like states.</span>
+          </dd>
+        </div>
+        <div class="thrusts__row">
+          <dt><span class="zh">让结构可见</span><span class="en">Making structure visible</span></dt>
+          <dd>
+            <span class="zh">发展 G4-Flame 一类探针，在活细胞里读出 G4 出现的时间与位置。</span>
+            <span class="en">Building probes such as G4-Flame to read when and where G4 forms in living cells.</span>
           </dd>
         </div>
       </dl>
@@ -149,145 +149,104 @@
     </div>
 
     <div class="band__body">
-      <ol class="papers">
-
-        <li class="paper">
+      <div class="papers">
+        <article class="paper">
           <div class="paper__plate">
-            <img src="assets/papers/jhep.jpg" width="620" height="465"
-                 alt="论文首页：IFRD1 orchestrates hepatocyte metabolism and macrophage interactions to facilitate liver regeneration">
+            <img src="assets/papers/natcomm.jpg" width="620" height="465" alt="论文首页：Metabolic licensing of quiescent glioblastoma activation and immune evasion via astrocyte-mitochondria shuttle">
           </div>
           <div class="paper__body">
-            <p class="paper__meta">
-              <span class="paper__journal">Journal of Hepatology</span>
-              <span class="paper__year">2026</span>
-              <span class="paper__role zh">参与作者</span><span class="paper__role en">Co-author</span>
-            </p>
-            <h3 class="paper__title"><a href="https://doi.org/10.1016/j.jhep.2026.03.012">IFRD1 orchestrates hepatocyte metabolism and macrophage interactions to facilitate liver regeneration</a></h3>
-            <p class="paper__note zh">IFRD1 协调肝细胞代谢与巨噬细胞之间的相互作用，推动肝再生。</p>
-            <p class="paper__note en">IFRD1 coordinates hepatocyte metabolism with macrophage crosstalk to drive liver regeneration.</p>
-          </div>
-        </li>
-
-        <li class="paper">
-          <div class="paper__plate">
-            <img src="assets/papers/advs.jpg" width="620" height="465"
-                 alt="论文首页：Glutamine Deprivation Triggers Tribbles Homolog 3 Dependent G-Quadruplex Resolution">
-          </div>
-          <div class="paper__body">
-            <p class="paper__meta">
-              <span class="paper__journal">Advanced Science</span>
-              <span class="paper__year">2026</span>
-              <span class="paper__role zh">第二作者</span><span class="paper__role en">Second author</span>
-            </p>
-            <h3 class="paper__title"><a href="https://doi.org/10.1002/advs.202520798">Glutamine deprivation triggers Tribbles homolog 3 dependent G-quadruplex resolution to maintain DNA repair and tumor survival</a></h3>
-            <p class="paper__note zh">谷氨酰胺剥夺下，TRIB3 依赖性地解开 G4，维持 DNA 修复与肿瘤存活。</p>
-            <p class="paper__note en">Under glutamine deprivation, TRIB3 resolves G4 to keep DNA repair and tumour survival intact.</p>
-          </div>
-        </li>
-
-        <li class="paper">
-          <div class="paper__plate">
-            <img src="assets/papers/nar.jpg" width="620" height="465"
-                 alt="论文首页：Development and application of G4-Flame as a visual biosensor for G4-DNA">
-          </div>
-          <div class="paper__body">
-            <p class="paper__meta">
-              <span class="paper__journal">Nucleic Acids Research</span>
-              <span class="paper__year">2026</span>
-              <span class="paper__role zh">共同通讯</span><span class="paper__role en">Co-corresponding</span>
-            </p>
-            <h3 class="paper__title"><a href="https://doi.org/10.1093/nar/gkag179">Development and application of G4-Flame as a visual biosensor for G4-DNA</a></h3>
-            <p class="paper__note zh">G4-Flame：把 G4 的形成变成可见信号的荧光探针，可用于成像与筛选。</p>
-            <p class="paper__note en">G4-Flame turns G4 formation into a visible signal, for imaging and for screening.</p>
-          </div>
-        </li>
-
-        <li class="paper">
-          <div class="paper__plate">
-            <img src="assets/papers/natcomm.jpg" width="620" height="465"
-                 alt="论文首页：Metabolic licensing of quiescent glioblastoma activation and immune evasion via astrocyte-mitochondria shuttle">
-          </div>
-          <div class="paper__body">
-            <p class="paper__meta">
-              <span class="paper__journal">Nature Communications</span>
-              <span class="paper__year">2026</span>
-              <span class="paper__role zh">参与作者</span><span class="paper__role en">Co-author</span>
-            </p>
+            <p class="paper__meta"><span class="paper__journal">Nature Communications</span><span class="paper__year">2026</span></p>
             <h3 class="paper__title"><a href="https://doi.org/10.1038/s41467-026-76828-2">Metabolic licensing of quiescent glioblastoma activation and immune evasion via astrocyte-mitochondria shuttle</a></h3>
             <p class="paper__note zh">星形胶质细胞向休眠的胶质瘤细胞输送线粒体，让它们复苏并逃避免疫清除。</p>
             <p class="paper__note en">Astrocytes hand mitochondria to dormant glioblastoma cells, waking them and shielding them from immune clearance.</p>
           </div>
-        </li>
-
-        <li class="paper">
+        </article>
+        <article class="paper">
           <div class="paper__plate">
-            <img src="assets/papers/bioconj.jpg" width="620" height="465"
-                 alt="论文首页：Bioorthogonal Probe BTD-Az Enables Sensitive and Rapid In Vivo Profiling of Protein Cysteine Sulfenylation">
+            <img src="assets/papers/jhep.jpg" width="620" height="465" alt="论文首页：IFRD1 orchestrates hepatocyte metabolism and macrophage interactions to facilitate liver regeneration">
           </div>
           <div class="paper__body">
-            <p class="paper__meta">
-              <span class="paper__journal">Bioconjugate Chemistry</span>
-              <span class="paper__year">2025</span>
-              <span class="paper__role zh">共同通讯</span><span class="paper__role en">Co-corresponding</span>
-            </p>
+            <p class="paper__meta"><span class="paper__journal">Journal of Hepatology</span><span class="paper__year">2026</span></p>
+            <h3 class="paper__title"><a href="https://doi.org/10.1016/j.jhep.2026.03.012">IFRD1 orchestrates hepatocyte metabolism and macrophage interactions to facilitate liver regeneration</a></h3>
+            <p class="paper__note zh">IFRD1 协调肝细胞代谢与巨噬细胞之间的相互作用，推动肝再生。</p>
+            <p class="paper__note en">IFRD1 coordinates hepatocyte metabolism with macrophage crosstalk to drive liver regeneration.</p>
+          </div>
+        </article>
+        <article class="paper">
+          <div class="paper__plate">
+            <img src="assets/papers/nar.jpg" width="620" height="465" alt="论文首页：Development and application of G4-Flame as a visual biosensor for G4-DNA">
+          </div>
+          <div class="paper__body">
+            <p class="paper__meta"><span class="paper__journal">Nucleic Acids Research</span><span class="paper__year">2026</span></p>
+            <h3 class="paper__title"><a href="https://doi.org/10.1093/nar/gkag179">Development and application of G4-Flame as a visual biosensor for G4-DNA</a></h3>
+            <p class="paper__note zh">G4-Flame：把 G4 的形成变成可见信号的荧光探针，可用于成像与筛选。</p>
+            <p class="paper__note en">G4-Flame turns G4 formation into a visible signal, for imaging and for screening.</p>
+          </div>
+        </article>
+        <article class="paper paper--text">
+          <div class="paper__plate paper__plate--text">
+            <p><span>Hepatoma Research</span><span>2026</span></p>
+          </div>
+          <div class="paper__body">
+            <h3 class="paper__title"><a href="https://doi.org/10.20517/2394-5079.2025.58">Metabolic reprogramming and the tumor microenvironment in hepatocellular carcinoma: mechanisms and therapeutic targeting</a></h3>
+            <p class="paper__note zh">综述：肝癌细胞的代谢重编程如何改造肿瘤微环境，以及哪些节点具备治疗可及性。</p>
+            <p class="paper__note en">A review of how metabolic reprogramming reshapes the hepatocellular carcinoma microenvironment, and which nodes are therapeutically reachable.</p>
+          </div>
+        </article>
+        <article class="paper">
+          <div class="paper__plate">
+            <img src="assets/papers/advs.jpg" width="620" height="465" alt="论文首页：Glutamine deprivation triggers Tribbles homolog 3 dependent G-quadruplex resolution to maintain DNA repair and tumor survival">
+          </div>
+          <div class="paper__body">
+            <p class="paper__meta"><span class="paper__journal">Advanced Science</span><span class="paper__year">2026</span></p>
+            <h3 class="paper__title"><a href="https://doi.org/10.1002/advs.202520798">Glutamine deprivation triggers Tribbles homolog 3 dependent G-quadruplex resolution to maintain DNA repair and tumor survival</a></h3>
+            <p class="paper__note zh">谷氨酰胺剥夺下，TRIB3 依赖性地解开 G4，维持 DNA 修复与肿瘤存活。</p>
+            <p class="paper__note en">Under glutamine deprivation, TRIB3 resolves G4 to keep DNA repair and tumour survival intact.</p>
+          </div>
+        </article>
+        <article class="paper">
+          <div class="paper__plate">
+            <img src="assets/papers/bioconj.jpg" width="620" height="465" alt="论文首页：Bioorthogonal probe BTD-Az enables sensitive and rapid in vivo profiling of protein cysteine sulfenylation">
+          </div>
+          <div class="paper__body">
+            <p class="paper__meta"><span class="paper__journal">Bioconjugate Chemistry</span><span class="paper__year">2025</span></p>
             <h3 class="paper__title"><a href="https://doi.org/10.1021/acs.bioconjchem.5c00418">Bioorthogonal probe BTD-Az enables sensitive and rapid in vivo profiling of protein cysteine sulfenylation</a></h3>
             <p class="paper__note zh">BTD-Az 探针让蛋白半胱氨酸亚磺酰化在活体中被快速、灵敏地标记出来。</p>
             <p class="paper__note en">The BTD-Az probe labels protein cysteine sulfenylation quickly and sensitively in vivo.</p>
           </div>
-        </li>
-
-        <li class="paper">
+        </article>
+        <article class="paper">
           <div class="paper__plate">
-            <img src="assets/papers/celldisc.jpg" width="620" height="465"
-                 alt="论文首页：IFRD1 promotes tumor cells low-cost survival under glutamine starvation via inhibiting histone H1.0 nucleophagy">
+            <img src="assets/papers/celldisc.jpg" width="620" height="465" alt="论文首页：IFRD1 promotes tumor cells「low-cost」survival under glutamine starvation via inhibiting histone H1.0 nucleophagy">
           </div>
           <div class="paper__body">
-            <p class="paper__meta">
-              <span class="paper__journal">Cell Discovery</span>
-              <span class="paper__year">2024</span>
-              <span class="paper__role zh">共同通讯</span><span class="paper__role en">Co-corresponding</span>
-            </p>
+            <p class="paper__meta"><span class="paper__journal">Cell Discovery</span><span class="paper__year">2024</span></p>
             <h3 class="paper__title"><a href="https://doi.org/10.1038/s41421-024-00668-x">IFRD1 promotes tumor cells「low-cost」survival under glutamine starvation via inhibiting histone H1.0 nucleophagy</a></h3>
             <p class="paper__note zh">IFRD1 抑制组蛋白 H1.0 的核自噬，让肿瘤在谷氨酰胺饥饿下以低成本维持存活。</p>
             <p class="paper__note en">IFRD1 blocks histone H1.0 nucleophagy so tumour cells survive glutamine starvation at low cost.</p>
           </div>
-        </li>
-
-        <li class="paper">
+        </article>
+        <article class="paper">
           <div class="paper__plate">
-            <img src="assets/papers/cellmet.jpg" width="620" height="465"
-                 alt="论文首页：The diapause-like colorectal cancer cells induced by SMC4 attenuation are characterized by low proliferation and chemotherapy insensitivity">
+            <img src="assets/papers/cellmet.jpg" width="620" height="465" alt="论文首页：The diapause-like colorectal cancer cells induced by SMC4 attenuation are characterized by low proliferation and chemotherapy insensitivity">
           </div>
           <div class="paper__body">
-            <p class="paper__meta">
-              <span class="paper__journal">Cell Metabolism</span>
-              <span class="paper__year">2023</span>
-              <span class="paper__role zh">共同一作</span><span class="paper__role en">Co-first author</span>
-            </p>
+            <p class="paper__meta"><span class="paper__journal">Cell Metabolism</span><span class="paper__year">2023</span></p>
             <h3 class="paper__title"><a href="https://doi.org/10.1016/j.cmet.2023.07.005">The diapause-like colorectal cancer cells induced by SMC4 attenuation are characterized by low proliferation and chemotherapy insensitivity</a></h3>
             <p class="paper__note zh">SMC4 缺失把结直肠癌细胞推入滞育样状态：增殖变慢，对化疗不再敏感。</p>
             <p class="paper__note en">Loss of SMC4 pushes colorectal cancer cells into a diapause-like state: slow-cycling and chemotherapy-insensitive.</p>
           </div>
-        </li>
-
-      </ol>
-
-      <div class="more">
-        <h3 class="more__title"><span class="zh">其他发表</span><span class="en">Also published</span></h3>
-        <ul class="more__list">
-          <li>
-            <p class="more__meta"><span>EMBO Reports</span><span>2020</span><span class="zh">独立一作</span><span class="en">Sole first author</span></p>
-            <p class="more__name"><a href="https://doi.org/10.15252/embr.201948796">LncRNA GUARDIN suppresses cellular senescence through a LRP130–PGC1α–FOXO4–p21-dependent signaling axis</a></p>
-          </li>
-          <li>
-            <p class="more__meta"><span>科学通报 Chinese Science Bulletin</span><span>2023</span><span class="zh">共同一作</span><span class="en">Co-first author</span></p>
-            <p class="more__name"><a href="https://scholar.google.com/scholar?q=SMC4+attenuation+induces+cancer+cells+to+enter+a+diapause+like+state">SMC4 缺失诱导肿瘤细胞进入滞育样状态：乳酸化与胞质分裂的协同调控</a></p>
-          </li>
-          <li>
-            <p class="more__meta"><span>Cell Death Discovery</span><span>2023</span><span class="zh">参与作者</span><span class="en">Co-author</span></p>
-            <p class="more__name"><a href="https://scholar.google.com/scholar?q=Sestrin2-mediated+disassembly+of+stress+granules+dampens+aerobic+glycolysis">Sestrin2-mediated disassembly of stress granules dampens aerobic glycolysis to overcome glucose starvation</a></p>
-          </li>
-        </ul>
+        </article>
+        <article class="paper paper--text">
+          <div class="paper__plate paper__plate--text">
+            <p><span>EMBO Reports</span><span>2020</span></p>
+          </div>
+          <div class="paper__body">
+            <h3 class="paper__title"><a href="https://doi.org/10.15252/embr.201948796">LncRNA GUARDIN suppresses cellular senescence through a LRP130–PGC1α–FOXO4–p21-dependent signaling axis</a></h3>
+            <p class="paper__note zh">lncRNA GUARDIN 经由 LRP130–PGC1α–FOXO4–p21 轴抑制细胞衰老。</p>
+            <p class="paper__note en">Guardin, a lncRNA, suppresses cellular senescence along a LRP130–PGC1α–FOXO4–p21 axis.</p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -295,31 +254,51 @@
   <section class="band band--projects" id="projects">
     <div class="band__label">
       <h2><span class="zh">科研项目</span><span class="en">Projects</span></h2>
-      <p class="band__note zh">两项主持</p>
-      <p class="band__note en">Two funded as principal investigator</p>
+      <p class="band__note zh">三项主持 · 一项参与</p>
+      <p class="band__note en">Three as principal investigator, one as co-investigator</p>
     </div>
 
     <div class="band__body">
-      <ul class="projects">
+            <ul class="projects">
         <li class="projects__item">
           <p class="projects__meta">
-            <span class="projects__span">2023–2025</span>
-            <span class="projects__fund zh">国家自然科学基金 · 青年科学基金</span>
-            <span class="projects__fund en">National Natural Science Foundation of China · Young Scientists Fund</span>
+            <span class="projects__span">2026–2028</span>
+            <span class="projects__fund zh">国家自然科学基金 · 细胞生物学基础研究青年专项</span>
+            <span class="projects__fund en">NSFC · Young Scientists Programme in Cell Biology</span>
             <span class="projects__role zh">主持</span><span class="projects__role en">PI</span>
           </p>
-          <p class="projects__name zh">凝聚蛋白调控非对称二甲基精氨酸代谢并参与结直肠癌肿瘤免疫</p>
-          <p class="projects__name en">Condensin-linked regulation of asymmetric dimethylarginine metabolism in colorectal cancer immunity</p>
+          <p class="projects__name zh">生理性 G4-DNA 在基因组稳定性维持及肿瘤治疗中的功能与调控机制</p>
+          <p class="projects__name en">Physiological G4-DNA in genome maintenance and tumour therapy: function and regulation</p>
         </li>
         <li class="projects__item">
           <p class="projects__meta">
-            <span class="projects__span">2022–2023</span>
-            <span class="projects__fund zh">安徽省自然科学基金 · 青年项目</span>
-            <span class="projects__fund en">Anhui Provincial Natural Science Foundation · Young Scholars Project</span>
+            <span class="projects__span">2026–2029</span>
+            <span class="projects__fund zh">国家自然科学基金 · 面上项目</span>
+            <span class="projects__fund en">NSFC · General Programme</span>
             <span class="projects__role zh">主持</span><span class="projects__role en">PI</span>
           </p>
-          <p class="projects__name zh">SMC 蛋白基于糖代谢重编程调控肿瘤生活史权衡</p>
-          <p class="projects__name en">SMC proteins tune tumour life-history trade-offs through glucose metabolic reprogramming</p>
+          <p class="projects__name zh">G-四链体在 DNA 复制过程中抑制转录的分子机制及其在肿瘤中的功能研究</p>
+          <p class="projects__name en">How G-quadruplexes suppress transcription during DNA replication, and what that does in tumours</p>
+        </li>
+        <li class="projects__item">
+          <p class="projects__meta">
+            <span class="projects__span">2027–2028</span>
+            <span class="projects__fund zh">青年创新重点基金</span>
+            <span class="projects__fund en">Youth Innovation Key Fund</span>
+            <span class="projects__role zh">主持</span><span class="projects__role en">PI</span>
+          </p>
+          <p class="projects__name zh">代谢酶非经典功能驱动 rG4 结构重塑与 RNA 命运调控</p>
+          <p class="projects__name en">Non-canonical functions of metabolic enzymes in rG4 remodelling and RNA fate</p>
+        </li>
+        <li class="projects__item">
+          <p class="projects__meta">
+            <span class="projects__span">2026–2029</span>
+            <span class="projects__fund zh">国家自然科学基金 · 企业联合基金</span>
+            <span class="projects__fund en">NSFC · Joint Fund with Industry</span>
+            <span class="projects__role zh">参与</span><span class="projects__role en">Co-investigator</span>
+          </p>
+          <p class="projects__name zh">滞育样肝癌细胞驱动免疫逃逸的多尺度解析与干预策略研究</p>
+          <p class="projects__name en">Diapause-like liver cancer cells drive immune escape: multi-scale analysis and intervention</p>
         </li>
       </ul>
 
@@ -365,6 +344,8 @@
   </div>
 </footer>
 
+<script src="assets/g4-structure.js"></script>
+<script src="dna.js"></script>
 <script src="main.js"></script>
 </body>
 </html>
