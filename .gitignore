@@ -1,0 +1,13 @@
+# source material — never published: publisher PDFs and the CV
+01_paper/
+02_cv/
+03_photo/
+
+# local working files, build scripts and browser screenshots
+_work/
+.chatecnu-work/
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store

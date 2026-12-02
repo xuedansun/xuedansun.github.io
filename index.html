@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>孙雪丹 · G-四链体与肿瘤转录调控 | Xuedan Sun</title>
+<meta name="description" content="孙雪丹，中国科学技术大学生命科学与医学部特任副研究员。研究 G-四链体等非 B 型 DNA 结构在肿瘤转录、复制与免疫中的作用。">
+<meta name="author" content="Xuedan Sun">
+<meta property="og:title" content="孙雪丹 · Xuedan Sun">
+<meta property="og:description" content="G-quadruplex and non-B DNA in cancer transcription. USTC, Division of Life Sciences and Medicine.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/ustc-emblem.svg" type="image/svg+xml">
+<script>
+  /* Restore the visitor's language before first paint to avoid a flash. */
+  try {
+    if (localStorage.getItem("sun-lang") === "en") {
+      document.documentElement.dataset.lang = "en";
+      document.documentElement.lang = "en";
+    }
+  } catch (e) {}
+</script>
+<link rel="preload" href="assets/fonts/plex-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/newsreader-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文 Skip to content</a>
+
+<header class="topbar">
+  <a class="brand" href="#top">
+    <span class="brand__name zh">孙雪丹</span><span class="brand__name en">Xuedan Sun</span>
+    <span class="brand__rule" aria-hidden="true"></span>
+    <span class="brand__unit">USTC</span>
+  </a>
+  <nav class="nav" aria-label="主导航">
+    <a href="#research"><span class="zh">研究</span><span class="en">Research</span></a>
+    <a href="#papers"><span class="zh">论文</span><span class="en">Papers</span></a>
+    <a href="#projects"><span class="zh">项目</span><span class="en">Projects</span></a>
+    <a href="#contact"><span class="zh">联系</span><span class="en">Contact</span></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language / 语言">
+    <button type="button" class="lang__btn" data-lang-btn="zh" aria-pressed="true">中</button>
+    <button type="button" class="lang__btn" data-lang-btn="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="hero__text">
+      <p class="affil">
+        <img class="affil__mark" src="assets/ustc-emblem.svg" alt="中国科学技术大学校徽" width="34" height="34">
+        <span class="affil__line zh">中国科学技术大学 生命科学与医学部<br><span class="affil__role">特任副研究员</span></span>
+        <span class="affil__line en">Division of Life Sciences and Medicine<br><span class="affil__role">University of Science and Technology of China · Associate Research Professor</span></span>
+      </p>
+
+      <h1 class="hero__name">
+        <span class="zh">孙雪丹</span>
+        <span class="en">Xuedan Sun</span>
+      </h1>
+
+      <p class="hero__claim zh">肿瘤细胞如何用非 B 型 DNA 结构——尤其是 G-四链体——调节转录、复制与免疫应答。</p>
+      <p class="hero__claim en">How cancer cells use non-B DNA structures, G-quadruplexes above all, to tune transcription, replication and immune response.</p>
+
+      <ul class="hero__links">
+        <li><a href="mailto:xuedans@ustc.edu.cn">xuedans@ustc.edu.cn</a></li>
+        <li><a href="#papers"><span class="zh">发表论文</span><span class="en">Publications</span></a></li>
+        <li><a href="https://scholar.google.com/citations?view_op=search_authors&amp;mauthors=Xuedan+Sun" data-scholar>Google Scholar</a></li>
+      </ul>
+    </div>
+
+    <figure class="hero__plate">
+      <img src="assets/g4-quadruplex-plate.png" width="1160" height="1156"
+           srcset="assets/g4-quadruplex-plate-640.png 640w, assets/g4-quadruplex-plate.png 1160w"
+           sizes="(max-width: 900px) 90vw, 520px"
+           alt="人端粒 DNA G-四链体的结构图：四条 DNA 链围成柱状，中心为配位的钾离子。">
+      <figcaption>
+        <span class="zh">人端粒 G-四链体 · 晶体结构 PDB 1KF1，中心圆点为配位 K⁺</span>
+        <span class="en">Human telomeric G-quadruplex, PDB 1KF1. The mark at the centre is a coordinated K⁺ ion.</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="band band--research" id="research">
+    <div class="band__label">
+      <h2><span class="zh">研究领域</span><span class="en">Research</span></h2>
+      <p class="band__note zh">G-四链体 · 非 B 型 DNA · 肿瘤转录调控</p>
+      <p class="band__note en">G-quadruplex · non-B DNA · transcriptional control in cancer</p>
+    </div>
+
+    <div class="band__body">
+      <div class="prose">
+        <p class="zh">G-四链体（G4）由富含鸟嘌呤的序列折叠而成：四个鸟嘌呤以 Hoogsteen 氢键围成一个平面四联体，多个四联体在 K⁺ 配位下堆叠成柱。这类结构集中在启动子、端粒与复制起始区，是转录和复制机器必须解开或绕行的结构路障。</p>
+        <p class="en">A G-quadruplex (G4) folds out of guanine-rich sequence. Four guanines hydrogen-bond into a planar tetrad, and stacked tetrads, held by coordinated K⁺, form a column. These structures cluster at promoters, telomeres and replication origins, where they become obstacles that transcription and replication machinery has to resolve or bypass.</p>
+
+        <p class="zh">我把这一结构问题放进肿瘤语境：在代谢应激与复制压力下，肿瘤细胞怎么解链、容忍，甚至利用 G4；染色质层面的相分离与组蛋白修饰，又如何决定一次转录暂停能否被释放。方法上结合结构选择性探针、活细胞成像，以及肝癌与结直肠癌模型。</p>
+        <p class="en">My work places that structural problem inside tumour biology: how cancer cells resolve, tolerate or exploit G4 under metabolic and replication stress, and how phase separation and histone modification decide whether a paused polymerase is released. The approaches combine structure-selective probes, live-cell imaging and liver and colorectal cancer models.</p>
+      </div>
+
+      <figure class="diagram">
+        <img src="assets/g4-tetrad.svg" width="520" height="520"
+             alt="G-四联体堆叠示意图：四层鸟嘌呤四联体，层间以圆点表示配位的钾离子。">
+        <figcaption>
+          <span class="zh">四层鸟嘌呤四联体沿 K⁺ 堆叠，构成 G-四链体的核心。</span>
+          <span class="en">Four guanine tetrads stacked along K⁺ ions form the core of a G-quadruplex.</span>
+        </figcaption>
+      </figure>
+
+      <dl class="thrusts">
+        <div class="thrusts__row">
+          <dt>
+            <span class="zh">G4 解链与 DNA 修复</span>
+            <span class="en">G4 resolution and DNA repair</span>
+          </dt>
+          <dd>
+            <span class="zh">TRIB3 依赖的 G4 解链维持谷氨酰胺剥夺下的 DNA 修复；G4 驱动 KDM2B 相分离，把转录抑制与肿瘤免疫重塑耦合在一起。</span>
+            <span class="en">TRIB3-dependent G4 resolution sustains DNA repair under glutamine deprivation. G4-driven KDM2B condensation couples transcriptional repression to immune remodelling in liver cancer.</span>
+          </dd>
+        </div>
+        <div class="thrusts__row">
+          <dt>
+            <span class="zh">转录暂停的释放</span>
+            <span class="en">Releasing the paused polymerase</span>
+          </dt>
+          <dd>
+            <span class="zh">染色质可及性与转录暂停的释放如何塑造肿瘤异质性和耐药表型，是这一方向的核心问题。</span>
+            <span class="en">How chromatin accessibility and pause-release control shape tumour heterogeneity and drug tolerance.</span>
+          </dd>
+        </div>
+        <div class="thrusts__row">
+          <dt>
+            <span class="zh">把 G4 看见</span>
+            <span class="en">Making G4 visible</span>
+          </dt>
+          <dd>
+            <span class="zh">发展 G4-Flame 一类可视化探针，在活细胞里读出 G4 出现的时间与位置，让结构假设可以被直接观察。</span>
+            <span class="en">Building visual probes such as G4-Flame so that when and where a G4 forms can be watched directly in living cells.</span>
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band band--papers" id="papers">
+    <div class="band__label">
+      <h2><span class="zh">代表论文</span><span class="en">Publications</span></h2>
+      <p class="band__note zh">按时间倒序 · 每篇左侧为该文首页</p>
+      <p class="band__note en">Newest first. Each plate is that paper's own first page.</p>
+    </div>
+
+    <div class="band__body">
+      <ol class="papers">
+
+        <li class="paper">
+          <div class="paper__plate">
+            <img src="assets/papers/jhep.jpg" width="620" height="465"
+                 alt="论文首页：IFRD1 orchestrates hepatocyte metabolism and macrophage interactions to facilitate liver regeneration">
+          </div>
+          <div class="paper__body">
+            <p class="paper__meta">
+              <span class="paper__journal">Journal of Hepatology</span>
+              <span class="paper__year">2026</span>
+              <span class="paper__role zh">参与作者</span><span class="paper__role en">Co-author</span>
+            </p>
+            <h3 class="paper__title"><a href="https://doi.org/10.1016/j.jhep.2026.03.012">IFRD1 orchestrates hepatocyte metabolism and macrophage interactions to facilitate liver regeneration</a></h3>
+            <p class="paper__note zh">IFRD1 协调肝细胞代谢与巨噬细胞之间的相互作用，推动肝再生。</p>
+            <p class="paper__note en">IFRD1 coordinates hepatocyte metabolism with macrophage crosstalk to drive liver regeneration.</p>
+          </div>
+        </li>
+
+        <li class="paper">
+          <div class="paper__plate">
+            <img src="assets/papers/advs.jpg" width="620" height="465"
+                 alt="论文首页：Glutamine Deprivation Triggers Tribbles Homolog 3 Dependent G-Quadruplex Resolution">
+          </div>
+          <div class="paper__body">
+            <p class="paper__meta">
+              <span class="paper__journal">Advanced Science</span>
+              <span class="paper__year">2026</span>
+              <span class="paper__role zh">第二作者</span><span class="paper__role en">Second author</span>
+            </p>
+            <h3 class="paper__title"><a href="https://doi.org/10.1002/advs.202520798">Glutamine deprivation triggers Tribbles homolog 3 dependent G-quadruplex resolution to maintain DNA repair and tumor survival</a></h3>
+            <p class="paper__note zh">谷氨酰胺剥夺下，TRIB3 依赖性地解开 G4，维持 DNA 修复与肿瘤存活。</p>
+            <p class="paper__note en">Under glutamine deprivation, TRIB3 resolves G4 to keep DNA repair and tumour survival intact.</p>
+          </div>
+        </li>
+
+        <li class="paper">
+          <div class="paper__plate">
+            <img src="assets/papers/nar.jpg" width="620" height="465"
+                 alt="论文首页：Development and application of G4-Flame as a visual biosensor for G4-DNA">
+          </div>
+          <div class="paper__body">
+            <p class="paper__meta">
+              <span class="paper__journal">Nucleic Acids Research</span>
+              <span class="paper__year">2026</span>
+              <span class="paper__role zh">共同通讯</span><span class="paper__role en">Co-corresponding</span>
+            </p>
+            <h3 class="paper__title"><a href="https://doi.org/10.1093/nar/gkag179">Development and application of G4-Flame as a visual biosensor for G4-DNA</a></h3>
+            <p class="paper__note zh">G4-Flame：把 G4 的形成变成可见信号的荧光探针，可用于成像与筛选。</p>
+            <p class="paper__note en">G4-Flame turns G4 formation into a visible signal, for imaging and for screening.</p>
+          </div>
+        </li>
+
+        <li class="paper">
+          <div class="paper__plate">
+            <img src="assets/papers/natcomm.jpg" width="620" height="465"
+                 alt="论文首页：Metabolic licensing of quiescent glioblastoma activation and immune evasion via astrocyte-mitochondria shuttle">
+          </div>
+          <div class="paper__body">
+            <p class="paper__meta">
+              <span class="paper__journal">Nature Communications</span>
+              <span class="paper__year">2026</span>
+              <span class="paper__role zh">参与作者</span><span class="paper__role en">Co-author</span>
+            </p>
+            <h3 class="paper__title"><a href="https://doi.org/10.1038/s41467-026-76828-2">Metabolic licensing of quiescent glioblastoma activation and immune evasion via astrocyte-mitochondria shuttle</a></h3>
+            <p class="paper__note zh">星形胶质细胞向休眠的胶质瘤细胞输送线粒体，让它们复苏并逃避免疫清除。</p>
+            <p class="paper__note en">Astrocytes hand mitochondria to dormant glioblastoma cells, waking them and shielding them from immune clearance.</p>
+          </div>
+        </li>
+
+        <li class="paper">
+          <div class="paper__plate">
+            <img src="assets/papers/bioconj.jpg" width="620" height="465"
+                 alt="论文首页：Bioorthogonal Probe BTD-Az Enables Sensitive and Rapid In Vivo Profiling of Protein Cysteine Sulfenylation">
+          </div>
+          <div class="paper__body">
+            <p class="paper__meta">
+              <span class="paper__journal">Bioconjugate Chemistry</span>
+              <span class="paper__year">2025</span>
+              <span class="paper__role zh">共同通讯</span><span class="paper__role en">Co-corresponding</span>
+            </p>
+            <h3 class="paper__title"><a href="https://doi.org/10.1021/acs.bioconjchem.5c00418">Bioorthogonal probe BTD-Az enables sensitive and rapid in vivo profiling of protein cysteine sulfenylation</a></h3>
+            <p class="paper__note zh">BTD-Az 探针让蛋白半胱氨酸亚磺酰化在活体中被快速、灵敏地标记出来。</p>
+            <p class="paper__note en">The BTD-Az probe labels protein cysteine sulfenylation quickly and sensitively in vivo.</p>
+          </div>
+        </li>
+
+        <li class="paper">
+          <div class="paper__plate">
+            <img src="assets/papers/celldisc.jpg" width="620" height="465"
+                 alt="论文首页：IFRD1 promotes tumor cells low-cost survival under glutamine starvation via inhibiting histone H1.0 nucleophagy">
+          </div>
+          <div class="paper__body">
+            <p class="paper__meta">
+              <span class="paper__journal">Cell Discovery</span>
+              <span class="paper__year">2024</span>
+              <span class="paper__role zh">共同通讯</span><span class="paper__role en">Co-corresponding</span>
+            </p>
+            <h3 class="paper__title"><a href="https://doi.org/10.1038/s41421-024-00668-x">IFRD1 promotes tumor cells「low-cost」survival under glutamine starvation via inhibiting histone H1.0 nucleophagy</a></h3>
+            <p class="paper__note zh">IFRD1 抑制组蛋白 H1.0 的核自噬，让肿瘤在谷氨酰胺饥饿下以低成本维持存活。</p>
+            <p class="paper__note en">IFRD1 blocks histone H1.0 nucleophagy so tumour cells survive glutamine starvation at low cost.</p>
+          </div>
+        </li>
+
+        <li class="paper">
+          <div class="paper__plate">
+            <img src="assets/papers/cellmet.jpg" width="620" height="465"
+                 alt="论文首页：The diapause-like colorectal cancer cells induced by SMC4 attenuation are characterized by low proliferation and chemotherapy insensitivity">
+          </div>
+          <div class="paper__body">
+            <p class="paper__meta">
+              <span class="paper__journal">Cell Metabolism</span>
+              <span class="paper__year">2023</span>
+              <span class="paper__role zh">共同一作</span><span class="paper__role en">Co-first author</span>
+            </p>
+            <h3 class="paper__title"><a href="https://doi.org/10.1016/j.cmet.2023.07.005">The diapause-like colorectal cancer cells induced by SMC4 attenuation are characterized by low proliferation and chemotherapy insensitivity</a></h3>
+            <p class="paper__note zh">SMC4 缺失把结直肠癌细胞推入滞育样状态：增殖变慢，对化疗不再敏感。</p>
+            <p class="paper__note en">Loss of SMC4 pushes colorectal cancer cells into a diapause-like state: slow-cycling and chemotherapy-insensitive.</p>
+          </div>
+        </li>
+
+      </ol>
+
+      <div class="more">
+        <h3 class="more__title"><span class="zh">其他发表</span><span class="en">Also published</span></h3>
+        <ul class="more__list">
+          <li>
+            <p class="more__meta"><span>EMBO Reports</span><span>2020</span><span class="zh">独立一作</span><span class="en">Sole first author</span></p>
+            <p class="more__name"><a href="https://doi.org/10.15252/embr.201948796">LncRNA GUARDIN suppresses cellular senescence through a LRP130–PGC1α–FOXO4–p21-dependent signaling axis</a></p>
+          </li>
+          <li>
+            <p class="more__meta"><span>科学通报 Chinese Science Bulletin</span><span>2023</span><span class="zh">共同一作</span><span class="en">Co-first author</span></p>
+            <p class="more__name"><a href="https://scholar.google.com/scholar?q=SMC4+attenuation+induces+cancer+cells+to+enter+a+diapause+like+state">SMC4 缺失诱导肿瘤细胞进入滞育样状态：乳酸化与胞质分裂的协同调控</a></p>
+          </li>
+          <li>
+            <p class="more__meta"><span>Cell Death Discovery</span><span>2023</span><span class="zh">参与作者</span><span class="en">Co-author</span></p>
+            <p class="more__name"><a href="https://scholar.google.com/scholar?q=Sestrin2-mediated+disassembly+of+stress+granules+dampens+aerobic+glycolysis">Sestrin2-mediated disassembly of stress granules dampens aerobic glycolysis to overcome glucose starvation</a></p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--projects" id="projects">
+    <div class="band__label">
+      <h2><span class="zh">科研项目</span><span class="en">Projects</span></h2>
+      <p class="band__note zh">两项主持</p>
+      <p class="band__note en">Two funded as principal investigator</p>
+    </div>
+
+    <div class="band__body">
+      <ul class="projects">
+        <li class="projects__item">
+          <p class="projects__meta">
+            <span class="projects__span">2023–2025</span>
+            <span class="projects__fund zh">国家自然科学基金 · 青年科学基金</span>
+            <span class="projects__fund en">National Natural Science Foundation of China · Young Scientists Fund</span>
+            <span class="projects__role zh">主持</span><span class="projects__role en">PI</span>
+          </p>
+          <p class="projects__name zh">凝聚蛋白调控非对称二甲基精氨酸代谢并参与结直肠癌肿瘤免疫</p>
+          <p class="projects__name en">Condensin-linked regulation of asymmetric dimethylarginine metabolism in colorectal cancer immunity</p>
+        </li>
+        <li class="projects__item">
+          <p class="projects__meta">
+            <span class="projects__span">2022–2023</span>
+            <span class="projects__fund zh">安徽省自然科学基金 · 青年项目</span>
+            <span class="projects__fund en">Anhui Provincial Natural Science Foundation · Young Scholars Project</span>
+            <span class="projects__role zh">主持</span><span class="projects__role en">PI</span>
+          </p>
+          <p class="projects__name zh">SMC 蛋白基于糖代谢重编程调控肿瘤生活史权衡</p>
+          <p class="projects__name en">SMC proteins tune tumour life-history trade-offs through glucose metabolic reprogramming</p>
+        </li>
+      </ul>
+
+      <div class="history">
+        <h3 class="history__title"><span class="zh">教育与工作经历</span><span class="en">Background</span></h3>
+        <p class="history__line zh">2015–2020　中国科学技术大学　细胞生物学　理学博士（导师 吴缅）<br>
+          2020–2023　中国科学技术大学　博士后（导师 刘连新）<br>
+          2023.11 起　中国科学技术大学 生命科学与医学部　特任副研究员</p>
+        <p class="history__line en">2015–2020　PhD in Cell Biology, USTC (advisor: Mian Wu)<br>
+          2020–2023　Postdoctoral researcher, USTC (advisor: Lianxin Liu)<br>
+          From Nov 2023　Associate Research Professor, Division of Life Sciences and Medicine, USTC</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--contact" id="contact">
+    <div class="band__label">
+      <h2><span class="zh">联系</span><span class="en">Contact</span></h2>
+      <p class="band__note zh">欢迎讨论合作与招录</p>
+      <p class="band__note en">Open to collaborations and enquiries</p>
+    </div>
+
+    <div class="band__body">
+      <div class="contact">
+        <p class="contact__mail"><a href="mailto:xuedans@ustc.edu.cn">xuedans@ustc.edu.cn</a></p>
+        <p class="contact__addr zh">安徽省合肥市金寨路 96 号<br>中国科学技术大学 生命科学与医学部</p>
+        <p class="contact__addr en">Division of Life Sciences and Medicine<br>University of Science and Technology of China<br>96 Jinzhai Road, Hefei, Anhui 230026, China</p>
+        <ul class="contact__links">
+          <li><a href="https://scholar.google.com/citations?view_op=search_authors&amp;mauthors=Xuedan+Sun" data-scholar>Google Scholar</a></li>
+          <li><a href="mailto:xuedans@ustc.edu.cn"><span class="zh">发送邮件</span><span class="en">Write an email</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__inner">
+    <p class="foot__credit zh">论文首页图版权归各期刊所有，仅用于介绍本人发表的研究。结构图版基于 PDB 1KF1 的公开渲染（Thomas Splettstoesser，CC BY-SA 3.0）按本站配色重绘。校徽版权归中国科学技术大学。</p>
+    <p class="foot__credit en">Paper first pages belong to their respective journals and are used only to cite my own work. The structure plate is a recoloured public rendering of PDB 1KF1 by Thomas Splettstoesser (CC BY-SA 3.0). The university emblem belongs to USTC.</p>
+    <p class="foot__sig"><span>©</span> <span id="year">2026</span> <span>Xuedan Sun</span></p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
