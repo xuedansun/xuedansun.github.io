@@ -449,6 +449,7 @@ html[data-lang="en"] .prose p { line-height: 1.78; }
   color: var(--ink-3);
 }
 .paper__journal { color: var(--accent); font-weight: 500; }
+.paper__date,
 .paper__year { font-variant-numeric: tabular-nums; }
 
 .paper__title {
