@@ -42,16 +42,31 @@
   if (year) {
     year.textContent = String(new Date().getFullYear());
   }
-  /* honour prefers-reduced-motion for the hero figure */
+  /* hero animation: paint the poster first, play once the page is loaded */
   var media = document.querySelector(".hero__media");
-  if (media && media.pause) {
+  if (media && media.play) {
+    var calm = false;
     try {
-      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-        media.removeAttribute("autoplay");
-        media.pause();
-      }
+      calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     } catch (err) {
-      /* no matchMedia: leave the browser default */
+      calm = false;
+    }
+    if (!calm) {
+      var play = function () {
+        var attempt = media.play();
+        if (attempt && attempt.catch) {
+          attempt.catch(function () {
+            /* autoplay blocked: the poster stays, which is fine */
+          });
+        }
+      };
+      if (document.readyState === "complete") {
+        setTimeout(play, 150);
+      } else {
+        window.addEventListener("load", function () {
+          setTimeout(play, 150);
+        });
+      }
     }
   }
 })();

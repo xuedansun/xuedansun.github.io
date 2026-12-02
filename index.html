@@ -67,9 +67,12 @@
     </div>
 
     <figure class="hero__plate">
-      <video class="hero__media" src="assets/g4-quadruplex-2160.mp4"
-             width="2160" height="2160" autoplay muted loop playsinline preload="auto"
-             aria-label="G-四链体与 A–Z 替代性核酸结构示意：中心是旋转的 G-四链体，四周标注三链 DNA、i-motif、十字形结构、RNA 发夹以及 A-DNA、B-DNA、Z-DNA。"></video>
+      <video class="hero__media" poster="assets/g4-poster.webp"
+             width="2160" height="2160" muted loop playsinline preload="none"
+             aria-label="G-四链体与 A–Z 替代性核酸结构示意：中心是旋转的 G-四链体，四周标注三链 DNA、i-motif、十字形结构、RNA 发夹以及 A-DNA、B-DNA、Z-DNA。">
+        <source src="assets/g4-1080.mp4" media="(max-width: 900px)" type="video/mp4">
+        <source src="assets/g4-2160.mp4" type="video/mp4">
+      </video>
       <figcaption>
         <span class="zh">G-四链体（中心）与它所属的 A–Z 替代性核酸构象家族：三链 DNA、i-motif、十字形结构、RNA 发夹。</span>
         <span class="en">The G-quadruplex at the centre of the A–Z alternative nucleic acid family: triplex DNA, i-motif, cruciform and RNA hairpin.</span>
@@ -92,9 +95,9 @@
 
       <figure class="poster">
         <div class="poster__frame">
-        <img class="zh" src="assets/research-map-zh.webp" width="1536" height="1024"
+        <img class="zh" loading="lazy" decoding="async" src="assets/research-map-zh.webp" width="1536" height="1024"
              alt="研究方向总览：四个方向共享 A–Z 替代性核酸这一主线。方向一 肿瘤等疾病中 G4-DNA/RNA 的生物学功能及靶向；方向二 新配体、抗体等工具与数据库平台、研究方法的开发及应用；方向三 新 G4 结合蛋白的发现及功能解析；方向四 A–Z 替代性核酸的发现及功能解析。">
-        <img class="en" src="assets/research-map-en.webp" width="1536" height="1024"
+        <img class="en" loading="lazy" decoding="async" src="assets/research-map-en.webp" width="1536" height="1024"
              alt="Research map: four directions around alternative A–Z nucleic acids — G4 biology and targeting in disease; ligands, antibodies, databases and methods; discovery of new G4-binding proteins; discovery and function of A–Z alternative nucleic acids.">
         </div>
         <figcaption>
