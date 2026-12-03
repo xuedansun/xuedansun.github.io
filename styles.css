@@ -371,6 +371,7 @@ html[data-lang="en"] .hero__claim { line-height: 1.68; }
 .band__label h1,
 .band__label h1,
 .band__label h1,
+.band__label h1,
 .band__label h2 {
   margin: 0;
   font-size: 1.3rem;
@@ -402,6 +403,7 @@ html[data-lang="en"] .band__label h1,
 .band__label h1,
 .band__label h1,
 .band__label h1,
+.band__label h1,
 .band__label h2 { font-family: var(--serif); font-weight: 500; font-size: 1.4rem; }
 
 .band__body { min-width: 0; }
@@ -411,13 +413,13 @@ html[data-lang="en"] .band__label h1,
 
 /* text reads in a column; the map then takes the full content width, so the
    two never compete for the same edge */
-.band--research .prose { max-width: 40em; }
+.band--research .prose { max-width: 100%; }
 .band--research .poster { max-width: 100%; }
 .band--research .questions { margin-top: clamp(24px, 3vw, 36px); }
 
 /* the opening claim carries the section, so it gets its own size step */
 .prose .lead {
-  max-width: 30em;
+  max-width: none;
   margin-bottom: 1.05em;
   font-size: clamp(1.04rem, 1.3vw, 1.18rem);
   line-height: 1.82;
@@ -427,11 +429,12 @@ html[data-lang="en"] .band__label h1,
 html[data-lang="en"] .prose .lead { line-height: 1.66; }
 
 .prose p {
-  max-width: 36em;
+  max-width: none;
   margin: 0 0 1.05em;
-  font-size: 1.0625rem;
-  line-height: 1.88;
+  font-size: 1.09rem;
+  line-height: 1.92;
   color: var(--ink-2);
+  text-wrap: pretty;
 }
 .prose p:first-child { color: var(--ink); }
 .prose p:last-child { margin-bottom: 0; }
