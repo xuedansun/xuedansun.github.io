@@ -421,7 +421,7 @@ html[data-lang="en"] .band__label h1,
 .prose .lead {
   max-width: none;
   margin-bottom: 1.05em;
-  font-size: clamp(1.04rem, 1.3vw, 1.18rem);
+  font-size: clamp(1.16rem, 1.5vw, 1.3rem);
   line-height: 1.82;
   color: var(--ink);
   letter-spacing: -0.006em;
