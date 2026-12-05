@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G4BIND 数据库 · 孙雪丹</title>
+<meta name="description" content="G4BIND：G4 结合蛋白整合数据库，提供人源 G4 结合蛋白检索、基于序列的 G4BP 预测、亚细胞定位蛋白组学与使用文档。">
+<meta name="author" content="Xuedan Sun">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "G4BIND",
+  "alternateName": "G-quadruplex Binding protein INtegrated Database",
+  "url": "https://g4bind.cn/",
+  "applicationCategory": "ResearchApplication",
+  "operatingSystem": "Web",
+  "description": "A protein-centered resource connecting curated G-quadruplex biology, subcellular proteomics and sequence-based candidate prioritisation for human G4-binding proteins.",
+  "inLanguage": [
+    "en",
+    "zh"
+  ],
+  "creator": {
+    "@id": "https://xuedansun.github.io/#person"
+  },
+  "publisher": {
+    "@id": "https://xuedansun.github.io/#person"
+  }
+}
+</script>
+<link rel="canonical" href="https://xuedansun.github.io/database.html">
+<meta name="theme-color" content="#f4f6fd">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Xuedan Sun">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="G4BIND 数据库 · 孙雪丹">
+<meta property="og:description" content="联系方式与合作咨询。">
+<meta property="og:url" content="https://xuedansun.github.io/database.html">
+<meta property="og:image" content="https://xuedansun.github.io/assets/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Xuedan Sun — G-quadruplex and A–Z alternative nucleic acids">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="G4BIND 数据库 · 孙雪丹">
+<meta name="twitter:description" content="联系方式与合作咨询。">
+<meta name="twitter:image" content="https://xuedansun.github.io/assets/og-card.png">
+<link rel="icon" href="assets/ustc-emblem.svg" type="image/svg+xml">
+<script>
+  /* Restore the visitor's language before first paint to avoid a flash. */
+  try {
+    if (localStorage.getItem("sun-lang") === "en") {
+      document.documentElement.dataset.lang = "en";
+      document.documentElement.lang = "en";
+    }
+  } catch (e) {}
+</script>
+<link rel="preload" href="assets/fonts/plex-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/newsreader-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文 Skip to content</a>
+
+<header class="topbar">
+  <a class="brand" href="index.html">
+    <span class="brand__name zh">孙雪丹</span><span class="brand__name en">Xuedan Sun</span>
+    <span class="brand__rule" aria-hidden="true"></span>
+    <span class="brand__unit">USTC</span>
+  </a>
+  <nav class="nav" aria-label="主导航">
+    <a href="index.html"><span class="zh">关于</span><span class="en">About</span></a>
+    <a href="publications.html"><span class="zh">论文</span><span class="en">Publications</span></a>
+    <a href="database.html" aria-current="page"><span class="zh">数据库</span><span class="en">Database</span></a>
+    <a href="projects.html"><span class="zh">项目</span><span class="en">Projects</span></a>
+    <a href="background.html"><span class="zh">经历</span><span class="en">Background</span></a>
+    <a href="contact.html"><span class="zh">联系</span><span class="en">Contact</span></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language / 语言">
+    <button type="button" class="lang__btn" data-lang-btn="zh" aria-pressed="true">中</button>
+    <button type="button" class="lang__btn" data-lang-btn="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="band band--database" id="database">
+    <div class="band__label">
+      <h1><span class="zh">数据库</span><span class="en">Database</span></h1>
+      <p class="band__note zh">G4BIND</p>
+      <p class="band__note en">G4BIND</p>
+    </div>
+
+    <div class="band__body">
+      <div class="prose">
+        <p class="zh lead">G4BIND 是我们搭建的 G4 结合蛋白数据库：把人工整理的 G4 结合蛋白记录、亚细胞定位蛋白组学与基于序列的候选优先级预测，整合在同一个可检索的平台里。</p>
+        <p class="en lead">G4BIND is our database of G4-binding proteins: curated human protein records, subcellular proteomics and sequence-based candidate prioritisation, held in one searchable platform.</p>
+        <p class="zh">它对应的正是研究方向二——把 G4 及相关结合分子「看得见、抓得住、预测得准」，并让这些工具可以被共享。平台面向科研使用，模型给出的百分位是排序指标，不是结合概率。</p>
+        <p class="en">It answers direction two directly: making G4 and its binders visible, capture-able and predictable, and sharing those tools. The platform is for research use, and model percentiles are ranking metrics rather than binding probabilities.</p>
+      </div>
+
+      <figure class="poster">
+        <div class="poster__frame">
+          <img src="assets/g4bind-home.webp" width="1400" height="952" loading="lazy" decoding="async"
+               alt="G4BIND 首页：检索框、四个模块入口（蛋白检索、G4BP 预测器、亚细胞 G4 蛋白组学、帮助与文档）。">
+        </div>
+        <figcaption>
+          <span class="zh">G4BIND 首页。<a href="https://g4bind.cn/" target="_blank" rel="noopener">打开 g4bind.cn</a></span>
+          <span class="en">The G4BIND home page. <a href="https://g4bind.cn/" target="_blank" rel="noopener">Open g4bind.cn</a></span>
+        </figcaption>
+      </figure>
+
+      <div class="modules">
+        <article class="module">
+          <p class="module__no">01</p>
+          <h3 class="module__title"><span class="zh">蛋白检索</span><span class="en">Protein Search</span></h3>
+          <p class="module__body zh">按基因名、蛋白名、UniProt 登录号或别名检索人源蛋白，查看注释、证据与模型排序。</p>
+          <p class="module__body en">Find human proteins by gene, name, UniProt accession or alias, then review annotations, evidence and model ranking.</p>
+        </article>
+        <article class="module">
+          <p class="module__no">02</p>
+          <h3 class="module__title"><span class="zh">G4BP 预测器</span><span class="en">G4BP Predictor</span></h3>
+          <p class="module__body zh">输入一段氨基酸序列即可打分：提供 Main 模型，以及仅在此处可用的 Core 严格证据敏感性视图。</p>
+          <p class="module__body en">Score an amino-acid sequence with the Main model, or inspect the Core strict-evidence sensitivity view available only here.</p>
+        </article>
+        <article class="module">
+          <p class="module__no">03</p>
+          <h3 class="module__title"><span class="zh">亚细胞 G4 蛋白组学</span><span class="en">Subcellular G4 Proteomics</span></h3>
+          <p class="module__body zh">按细胞核、细胞质与线粒体等定位，查看分辨率更高的 G4 相关蛋白组学数据。</p>
+          <p class="module__body en">Explore localization-resolved G4-associated proteomics across nuclear, cytoplasmic and mitochondrial contexts.</p>
+        </article>
+        <article class="module">
+          <p class="module__no">04</p>
+          <h3 class="module__title"><span class="zh">帮助与文档</span><span class="en">Help & Documentation</span></h3>
+          <p class="module__body zh">模型说明、分数解读、证据定义，以及使用 G4BIND 的具体操作指引。</p>
+          <p class="module__body en">The model guide, score interpretation, evidence definitions and practical instructions for using G4BIND.</p>
+        </article>
+      </div>
+
+      <div class="notes">
+        <p class="notes__item zh"><strong>模型策略</strong>　蛋白检索使用 Main 目录模型；Core 是仅在预测器中可用的严格证据敏感性模型。</p>
+        <p class="notes__item en"><strong>Model policy</strong>　Protein Search uses the Main catalog model; Core is a strict-evidence sensitivity model available only in the predictor.</p>
+        <p class="notes__item zh"><strong>引用</strong>　G4BIND — G-quadruplex Binding protein INtegrated Database。</p>
+        <p class="notes__item en"><strong>Citation</strong>　G4BIND — G-quadruplex Binding protein INtegrated Database.</p>
+        <p class="notes__item zh">仅供科研使用。模型百分位为排序指标，不代表结合概率。</p>
+        <p class="notes__item en">Research use only. Model percentiles are ranking metrics, not binding probabilities.</p>
+      </div>
+
+      <p class="cta">
+        <a href="https://g4bind.cn/" target="_blank" rel="noopener"><span class="zh">打开 G4BIND</span><span class="en">Open G4BIND</span></a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__inner">
+    <p class="foot__credit zh">论文首页图版权归各期刊所有，仅用于介绍本人发表的研究。首屏结构图为本站自制示意。校徽版权归中国科学技术大学。</p>
+    <p class="foot__credit en">Paper first pages belong to their respective journals and are used only to cite my own work. The hero diagram was drawn for this site. The university emblem belongs to USTC.</p>
+    <p class="foot__sig"><span>©</span> <span id="year">2026</span> <span>Xuedan Sun</span></p>
+  </div>
+</footer>
+
+<script src="main.js?v=3"></script>
+</body>
+</html>
